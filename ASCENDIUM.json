@@ -1,9 +1,9 @@
 {
   "version": "1.0.3",
-  "title": "ASCENDIUM v1.0.3 - Patch",
-  "body": "Ascendium now running on Hytale's 0.8 Update! From this patch, the mod won't change items ID anymore to apply rarities! Structures now generate with world gen instead. Also, the Interface Studio UI now visualizes other mods and vanilla HUDs. Worldmap markers adjustements. Plus fixes. Thank you for playing!",
+  "title": "Merry Christmas! - From the ASCENDIUM Team",
+  "body": "Last version of Ascendium is v1.0.3. The v1.0.4 is coming soon. Thank you for playing!",
   "es-ES": {
-    "title": "ASCENDIUM v1.0.3 - Parche",
-    "body": "Ascendium ahora está en la actualización 0.8 de Hytale! A partir de este parche, el mod ya no cambiará los ID de los objetos para aplicar rarezas! Las estructuras ahora se generan con la generación del mundo. Además, la UI del Interface Studio ahora visualiza HUDs de otros mods y los vanilla. Ajustes a los marcadores del mapa del mundo. Además, fixes. ¡Gracias por jugar!"
+    "title": "¡Feliz Navidad! - Del equipo de ASCENDIUM",
+    "body": "La última versión de Ascendium es la v1.0.3. Pronto llega la v1.0.4. ¡Gracias por jugar!"
   }
 }
